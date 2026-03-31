@@ -1,0 +1,5 @@
+/.env
+/data/
+/coverage/
+/node_modules/
+/3rdparty/

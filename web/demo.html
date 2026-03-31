@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Token Stats Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Mock Preview</p>
+          <h1>Token Stats Dashboard</h1>
+          <p class="subtitle">
+            This page uses seeded mock data so you can preview the UI before
+            wiring real upstreams and client keys.
+          </p>
+          <p class="hero-actions">
+            <a class="ghost-link" href="/">Back To Live Dashboard</a>
+          </p>
+        </div>
+        <article class="card auth-card">
+          <label>Mode</label>
+          <div class="pill-row">
+            <span class="pill active">Mock Data</span>
+            <span class="pill">Read-only Preview</span>
+          </div>
+          <p class="helper-copy">
+            Use this mock page to iterate on the visual design before exposing
+            real token usage.
+          </p>
+        </article>
+      </section>
+
+      <section class="toolbar card">
+        <div class="toolbar-grid">
+          <label>
+            From
+            <input id="from" type="date" />
+          </label>
+          <label>
+            To
+            <input id="to" type="date" />
+          </label>
+          <label>
+            Bucket
+            <select id="bucket">
+              <option value="day">Day</option>
+              <option value="hour">Hour</option>
+            </select>
+          </label>
+          <button id="refresh" type="button">Regenerate Mock View</button>
+        </div>
+      </section>
+
+      <section class="stats-grid" id="summary-grid"></section>
+
+      <section class="content-grid">
+        <article class="card">
+          <div class="section-head">
+            <h2>Timeline</h2>
+            <span id="timeline-total"></span>
+          </div>
+          <div id="timeline" class="timeline"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-head">
+            <h2>Top Models</h2>
+          </div>
+          <div id="models" class="table-host"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-head">
+            <h2>Client Keys</h2>
+          </div>
+          <div id="clients" class="table-host"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-head">
+            <h2>Upstreams</h2>
+          </div>
+          <div id="upstreams" class="table-host"></div>
+        </article>
+
+        <article class="card wide">
+          <div class="section-head">
+            <h2>Recent Requests</h2>
+          </div>
+          <div id="events" class="table-host"></div>
+        </article>
+      </section>
+    </main>
+    <script type="module" src="./demo.js"></script>
+  </body>
+  </html>
